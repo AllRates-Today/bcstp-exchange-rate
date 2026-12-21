@@ -32,52 +32,52 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-18 by Banco Central de São Tomé e Príncipe — 42 rates. Updated 2026-12-18.</summary>
+<summary>Table as text: published 2026-12-21 by Banco Central de São Tomé e Príncipe — 42 rates. Updated 2026-12-21.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| BRL | STN | buy | 3.9984 |
-| BRL | STN | middle | 4.0284 |
-| BRL | STN | sell | 4.0584 |
-| CAD | STN | buy | 15.8422 |
-| CAD | STN | middle | 15.961 |
-| CAD | STN | sell | 16.0799 |
-| CHF | STN | buy | 26.3384 |
-| CHF | STN | middle | 26.536 |
-| CHF | STN | sell | 26.7335 |
-| CNY | STN | buy | 3.4114 |
-| CNY | STN | middle | 3.437 |
-| CNY | STN | sell | 3.4626 |
-| DKK | STN | buy | 3.2772 |
-| DKK | STN | middle | 3.3018 |
-| DKK | STN | sell | 3.3264 |
+| BRL | STN | buy | 4.0328 |
+| BRL | STN | middle | 4.063 |
+| BRL | STN | sell | 4.0933 |
+| CAD | STN | buy | 15.8545 |
+| CAD | STN | middle | 15.9734 |
+| CAD | STN | sell | 16.0923 |
+| CHF | STN | buy | 26.3639 |
+| CHF | STN | middle | 26.5617 |
+| CHF | STN | sell | 26.7594 |
+| CNY | STN | buy | 3.4143 |
+| CNY | STN | middle | 3.4399 |
+| CNY | STN | sell | 3.4655 |
+| DKK | STN | buy | 3.2773 |
+| DKK | STN | middle | 3.3019 |
+| DKK | STN | sell | 3.3265 |
 | EUR | STN | buy | 24.5 |
 | EUR | STN | middle | 24.5 |
 | EUR | STN | sell | 24.5 |
-| GBP | STN | buy | 29.2195 |
-| GBP | STN | middle | 29.4387 |
-| GBP | STN | sell | 29.6578 |
-| JPY | STN | buy | 0.1419 |
-| JPY | STN | middle | 0.143 |
-| JPY | STN | sell | 0.144 |
-| NOK | STN | buy | 2.277 |
-| NOK | STN | middle | 2.294 |
-| NOK | STN | sell | 2.3111 |
-| SEK | STN | buy | 2.1614 |
-| SEK | STN | middle | 2.1776 |
-| SEK | STN | sell | 2.1938 |
-| USD | STN | buy | 22.8737 |
-| USD | STN | middle | 23.0452 |
-| USD | STN | sell | 23.2168 |
+| GBP | STN | buy | 29.2894 |
+| GBP | STN | middle | 29.5091 |
+| GBP | STN | sell | 29.7287 |
+| JPY | STN | buy | 0.1417 |
+| JPY | STN | middle | 0.1428 |
+| JPY | STN | sell | 0.1439 |
+| NOK | STN | buy | 2.2897 |
+| NOK | STN | middle | 2.3069 |
+| NOK | STN | sell | 2.3241 |
+| SEK | STN | buy | 2.1714 |
+| SEK | STN | middle | 2.1877 |
+| SEK | STN | sell | 2.204 |
+| USD | STN | buy | 22.8886 |
+| USD | STN | middle | 23.0603 |
+| USD | STN | sell | 23.232 |
 | XAF | STN | buy | 0.0374 |
 | XAF | STN | middle | 0.0376 |
 | XAF | STN | sell | 0.0379 |
-| XDR | STN | buy | 30.3737 |
-| XDR | STN | middle | 30.3737 |
-| XDR | STN | sell | 30.3737 |
-| ZAR | STN | buy | 1.2938 |
-| ZAR | STN | middle | 1.3035 |
-| ZAR | STN | sell | 1.3132 |
+| XDR | STN | buy | 30.4234 |
+| XDR | STN | middle | 30.4234 |
+| XDR | STN | sell | 30.4234 |
+| ZAR | STN | buy | 1.2917 |
+| ZAR | STN | middle | 1.3014 |
+| ZAR | STN | sell | 1.3111 |
 
 </details>
 
